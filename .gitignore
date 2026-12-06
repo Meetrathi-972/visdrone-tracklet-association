@@ -6,3 +6,4 @@ data/
 outputs/
 *.pth
 *.pt
+association.png

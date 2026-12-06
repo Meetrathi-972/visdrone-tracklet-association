@@ -21,3 +21,14 @@ The output contains three tracklets. Object 1 has two tracklets because its obse
 | [KD-tree association](notebooks/kdtree.ipynb) | Normalize features and investigate nearest-neighbor matching |
 
 The notebooks preserve the exploratory pipeline. To run them on real footage, acquire VisDrone MOT through its dataset maintainers, supply your local frame and annotation folders, and update the historical notebook paths. The quick start verifies tracklet construction. Reproducing the full association experiment requires its feature inputs and evaluation setup.
+
+## Visualize a candidate association
+
+```sh
+python -m pip install -r requirements.txt
+python association_demo.py
+```
+
+The demo uses synthetic appearance features and a temporal gate to propose a link from tracklet 1 to tracklet 2. The dashed line shows the candidate link across the gap. This small example illustrates the association step; it does not report a full tracking benchmark score.
+
+![Three synthetic tracklets and a proposed association across a gap](examples/association.png)
